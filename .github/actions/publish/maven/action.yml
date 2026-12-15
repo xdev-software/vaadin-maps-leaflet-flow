@@ -18,7 +18,7 @@ runs:
     uses: actions/setup-java@v6
     with: # running setup-java overwrites the settings.xml
       distribution: 'temurin'
-      java-version: '17'
+      java-version: '21'
       server-id: github-central
       server-password-env-var: PACKAGES_CENTRAL_TOKEN
       mvn-server-repository-origins: github-central:https://maven.pkg.github.com
